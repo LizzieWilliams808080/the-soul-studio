@@ -1,0 +1,195 @@
+media:
+  input: assets
+  output: assets
+
+content:
+  - name: settings
+    label: Studio Settings (Reviews, FHT & Live Links)
+    type: file
+    path: data/settings.json
+    fields:
+      - name: google_review_count
+        label: Number of 5-Star Google Reviews
+        type: number
+      - name: show_fht_membership
+        label: Show Federation of Holistic Therapists (FHT) Membership?
+        type: boolean
+      - name: fht_membership_label
+        label: FHT Membership Wording
+        type: string
+      - name: square_egift_url
+        label: Square eGift Card Checkout Link
+        type: string
+      - name: web3forms_access_key
+        label: Booking Form Access Key (Web3Forms)
+        type: string
+      - name: ticket_tailor_url
+        label: Ticket Tailor Box Office Link (Optional)
+        type: string
+      - name: phone
+        label: Studio Phone Number
+        type: string
+      - name: email
+        label: Studio Email Address
+        type: string
+
+  - name: events
+    label: Upcoming Events & Workshops
+    type: file
+    path: data/events.json
+    fields:
+      - name: events
+        label: Events List (Add, Edit or Delete Anytime)
+        type: object
+        list: true
+        fields:
+          - name: eyebrow
+            label: Small Label Above Title (e.g. Upcoming Gathering · Esher)
+            type: string
+          - name: title
+            label: Event Title
+            type: string
+          - name: date_time
+            label: Date & Time
+            type: string
+          - name: location
+            label: Venue / Location
+            type: string
+          - name: price
+            label: Ticket Price
+            type: string
+          - name: description
+            label: Event Description
+            type: text
+          - name: image
+            label: Event Photo or Flyer
+            type: image
+          - name: image_fit
+            label: Photo Display Style
+            type: select
+            options:
+              values:
+                - value: cover
+                  label: Fill Frame (Best for Photos)
+                - value: contain
+                  label: Show Whole Flyer Without Cropping (Best for Posters/Flyers)
+          - name: button_label
+            label: Button Text (e.g. Book Your Space)
+            type: string
+          - name: button_url
+            label: Booking Link (Ticket Tailor, West Horsley Place, or book.html)
+            type: string
+          - name: open_new_tab
+            label: Open Booking Link in New Tab?
+            type: boolean
+
+  - name: photos
+    label: Website Photos (Swap Any Photo Across All Pages)
+    type: file
+    path: data/photos.json
+    fields:
+      - name: about_portrait
+        label: "About: Main Top Portrait of Lizzie"
+        type: image
+      - name: about_chat
+        label: "About: Consultation / Chat Photo"
+        type: image
+      - name: about_retreats
+        label: "About: Seasonal Workshops & Retreats Photo"
+        type: image
+      - name: children_hero
+        label: "Children: Main Hero Photo"
+        type: image
+      - name: children_session
+        label: "Children: Session Photo"
+        type: image
+      - name: energy_hero
+        label: "Energy Work: Main Hero Photo"
+        type: image
+      - name: energy_biofield
+        label: "Energy Work: Biofield Energy Balance Photo"
+        type: image
+      - name: energy_emotional
+        label: "Energy Work: Emotional Release Photo"
+        type: image
+      - name: energy_essences
+        label: "Energy Work: Bespoke Flower Essences Photo"
+        type: image
+      - name: events_hero
+        label: "Events: Main Hero Photo"
+        type: image
+      - name: events_altar
+        label: "Events: Seasonal Altar Photo"
+        type: image
+      - name: events_fairylights
+        label: "Events: Garden Studio Evening Photo"
+        type: image
+      - name: events_essences
+        label: "Events: Flower Essences Photo"
+        type: image
+      - name: events_woodland
+        label: "Events: Hosting & Corporate Wellness Photo"
+        type: image
+      - name: vouchers_hero
+        label: "Gift Vouchers: Main Hero Photo"
+        type: image
+      - name: home_hero
+        label: "Homepage: Hero Portrait (Lizzie in Doorway)"
+        type: image
+      - name: home_winter_ritual
+        label: "Homepage: Winter Wellness Ritual Spotlight"
+        type: image
+      - name: home_card_reflexology
+        label: "Homepage: Reflexology Card Photo"
+        type: image
+      - name: home_card_energy
+        label: "Homepage: Energy Work Card Photo"
+        type: image
+      - name: home_card_rituals
+        label: "Homepage: Rituals & Soul Sessions Card Photo"
+        type: image
+      - name: home_card_children
+        label: "Homepage: Children's Reflexology Card Photo"
+        type: image
+      - name: home_card_events
+        label: "Homepage: Events & Workshops Card Photo"
+        type: image
+      - name: home_studio_view
+        label: "Homepage: Garden Studio View Photo"
+        type: image
+      - name: reflexology_hero
+        label: "Reflexology: Main Hero Interior Photo"
+        type: image
+      - name: reflexology_traditional
+        label: "Reflexology: Everyday & Traditional Photo"
+        type: image
+      - name: reflexology_womens_health
+        label: "Reflexology: Women's Health & Menopause Photo"
+        type: image
+      - name: reflexology_emotional
+        label: "Reflexology: Emotional Release Photo"
+        type: image
+      - name: reflexology_essences
+        label: "Reflexology: Bespoke Flower Essences Photo"
+        type: image
+      - name: rituals_hero
+        label: "Rituals: Page Header Photo"
+        type: image
+      - name: rituals_winter_main
+        label: "Rituals: Winter Wellness Main Photo"
+        type: image
+      - name: rituals_footsoak
+        label: "Rituals: Foot Soak Gallery Photo"
+        type: image
+      - name: rituals_oracle
+        label: "Rituals: Oracle Cards Gallery Photo"
+        type: image
+      - name: rituals_hands_on
+        label: "Rituals: Hands-On Reflexology Gallery Photo"
+        type: image
+      - name: rituals_essences
+        label: "Rituals: Flower Essences Gallery Photo"
+        type: image
+      - name: rituals_soul_session
+        label: "Rituals: The Soul Session Photo"
+        type: image

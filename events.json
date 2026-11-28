@@ -1,0 +1,30 @@
+{
+  "events": [
+    {
+      "eyebrow": "Upcoming Gathering \u00b7 Esher",
+      "title": "Winter Solstice Gathering | Returning to the Light",
+      "date_time": "Sunday 20 December \u00b7 1:30\u20133:30 PM",
+      "location": "The FIT Partnership, Esher, Surrey",
+      "price": "See booking link",
+      "description": "An intimate seasonal gathering with Lizzie (The Soul Studio) and Suz (Divine Gongs), honouring the stillness of the shortest day with reflection, grounded bodywork, and resonant gongs.",
+      "image": "assets/winter-solstice-20dec-flyer.webp",
+      "image_fit": "contain",
+      "button_label": "Book Your Space",
+      "button_url": "book.html?treatment=Winter+Solstice+Gathering+(20+Dec)",
+      "open_new_tab": false
+    },
+    {
+      "eyebrow": "Seasonal Retreat \u00b7 West Horsley Place",
+      "title": "Winter Recharge | A Reflexology & Sound Bath Retreat",
+      "date_time": "Thursday 25 February \u00b7 10:00 AM \u2013 12:30 PM",
+      "location": "The Barn, West Horsley Place, Surrey",
+      "price": "\u00a346 per ticket",
+      "description": "A morning with Lizzie Williams and Sam Bellanca combining self-reflexology, gentle somatic and nature-based grounding practices, and an immersive gong bath. Tea and coffee included.",
+      "image": "assets/lizzie-singing-bowl.webp",
+      "image_fit": "cover",
+      "button_label": "Book at West Horsley Place",
+      "button_url": "https://westhorsleyplace.org/whats-on/winter-recharge",
+      "open_new_tab": true
+    }
+  ]
+}
